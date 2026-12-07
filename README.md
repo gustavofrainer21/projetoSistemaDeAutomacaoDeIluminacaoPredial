@@ -9,6 +9,16 @@ Projeto da disciplina **Objetos Inteligentes Conectados** (Universidade Presbite
 - **Dispositivo 2 (atuador) no Wokwi:** https://wokwi.com/projects/481422034321038337
 - **Artigo:** [Modelo_de_Artigo-Trabalho_Objetos_Inteligentes_Conectados - v10.pdf](https://github.com/user-attachments/files/35956019/Modelo_de_Artigo-Trabalho_Objetos_Inteligentes_Conectados.-.v10.pdf)
 
+## Introdução
+
+Em edifícios, a iluminação artificial costuma permanecer ligada mesmo quando a luz natural já é suficiente, o que gera desperdício de energia elétrica. Este projeto propõe um sistema de automação que mede a luminosidade do ambiente e aciona a luminária apenas quando necessário, reduzindo o consumo sem prejudicar o conforto visual.
+
+A solução foi desenvolvida de forma simulada, com dois dispositivos ESP32 no Wokwi (sensor e atuador) que se comunicam por MQTT com o Node-RED. O Node-RED aplica as regras de negócio (histerese de luminosidade e ajuste pela cobertura de nuvens da API OpenWeather) e grava os dados no InfluxDB Cloud, e o Grafana exibe os dashboards de monitoramento e de eficiência energética. No experimento simulado, o cenário com automação (B) consumiu 45,7 % menos energia que o cenário sem automação (A).
+
+## ODS 7 – Energia Limpa e Acessível
+
+O projeto contribui para o **Objetivo de Desenvolvimento Sustentável 7**, que busca assegurar o acesso confiável, sustentável, moderno e a preço acessível à energia para todos. O foco está na **Meta 7.3**, que trata de dobrar a taxa global de melhoria da eficiência energética: ao desligar a iluminação artificial quando há luz natural suficiente, o sistema reduz o consumo de energia predial. O indicador associado à meta é o 7.3.1 (intensidade energética); o resultado obtido aqui é uma evidência local, medida em simulação, e não uma medida desse indicador nacional.
+
 ## 1. Descrição
 
 Um dispositivo mede a luminosidade do ambiente (LDR) e a potência da luminária (potenciômetro, que simula um sensor de potência).
@@ -112,6 +122,17 @@ Capturas de tela em `docs/capturas/`. O valor é uma evidência local, obtida em
 ## 7. Dashboards
 - **Dashboard 1 – Monitoramento:** luminosidade × limiar, estado da luminária, potência, número de acionamentos, nuvens.
 - **Dashboard 2 – Eficiência energética (ODS 7.3):** energia por cenário, economia (kWh e %), energia acumulada, horas ligada × período.
+
+
+### Capturas dos dashboards
+
+**Dashboard 1 – Monitoramento**
+
+![Dashboard 1 – Monitoramento](docs/capturas/dashboard1_monitoramento.png)
+
+**Dashboard 2 – Eficiência energética (ODS 7.3)**
+
+![Dashboard 2 – Eficiência energética](docs/capturas/dashboard2_eficiencia_energetica.png)
 
 ## 8. Observações de operação
 - Mantenha as duas janelas do Wokwi **visíveis**: com a aba oculta, o simulador desacelera e o broker público derruba a conexão.

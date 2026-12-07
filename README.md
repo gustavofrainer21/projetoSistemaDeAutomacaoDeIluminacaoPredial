@@ -7,9 +7,7 @@ Projeto da disciplina **Objetos Inteligentes Conectados** (Universidade Presbite
 - **Vídeo de apresentação:** https://youtu.be/Xm0vimuuBnM?si=MwYP99PlbZpheKJM
 - **Dispositivo 1 (sensor) no Wokwi:** https://wokwi.com/projects/481422055951067137
 - **Dispositivo 2 (atuador) no Wokwi:** https://wokwi.com/projects/481422034321038337
-- **Artigo:** [Modelo_de_Artigo-Trabalho_Objetos_Inteligentes_Conectados - v3.pdf](https://github.com/user-attachments/files/35955940/Modelo_de_Artigo-Trabalho_Objetos_Inteligentes_Conectados.-.v3.pdf)
-
-
+- **Artigo:** [Modelo_de_Artigo-Trabalho_Objetos_Inteligentes_Conectados - v10.pdf](https://github.com/user-attachments/files/35956019/Modelo_de_Artigo-Trabalho_Objetos_Inteligentes_Conectados.-.v10.pdf)
 
 ## 1. Descrição
 
